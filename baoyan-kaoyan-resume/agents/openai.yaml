@@ -1,6 +1,6 @@
 interface:
   display_name: "保研考研复试简历"
-  short_description: "将真实经历重构为一页、可追问、可答辩的研究生面试简历"
+  short_description: "将原始经历合理包装为一页、可追问、可答辩的研究生面试简历"
   default_prompt: "使用 $baoyan-kaoyan-resume 将我的材料重构为一页式保研或考研复试简历。"
 policy:
   allow_implicit_invocation: true
